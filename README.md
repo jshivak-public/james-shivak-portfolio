@@ -26,3 +26,4 @@ The folder is ready for any static host:
 - Styling and responsive behavior: `styles.css`
 - Navigation, motion, and interactions: `site.js`
 - Resume download: `James_Shivak_Resume.pdf`
+- Favicon source: `favicon.svg` (with PNG, ICO, and Apple touch variants)

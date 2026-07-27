@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="JS monogram">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111616"/>
+      <stop offset="1" stop-color="#050707"/>
+    </linearGradient>
+    <linearGradient id="acid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e7ffbd"/>
+      <stop offset="1" stop-color="#9dff57"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Clipped-corner defense-tech enclosure -->
+  <path d="M8 2h40l14 14v40l-6 6H16L2 48V8z" fill="url(#bg)"/>
+  <path d="M8.8 4.5h37.9l12.8 12.8v37.6l-4.6 4.6H17.2L4.5 46.8V8.7z" fill="none" stroke="#2c3630" stroke-width="1"/>
+
+  <!-- Targeting / systems grid details -->
+  <path d="M4 22h9M51 22h9M32 4v7M32 53v7" stroke="#789064" stroke-width="1" opacity=".65"/>
+  <path d="M12 13h6M12 13v6M52 45h-6M52 45v6" stroke="#b8ff72" stroke-width="1.4"/>
+  <circle cx="52" cy="13" r="2" fill="#b8ff72" filter="url(#glow)"/>
+  <path d="M9 52h14" stroke="#b8ff72" stroke-width="2"/>
+
+  <!-- JS stencil monogram -->
+  <text x="31" y="43" text-anchor="middle" fill="#f1f5ef"
+        font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="800"
+        letter-spacing="-3">JS</text>
+  <path d="M31 17v31" stroke="#0a0d0c" stroke-width="2" opacity=".85"/>
+  <path d="M42.5 18v27" stroke="url(#acid)" stroke-width="2.5" filter="url(#glow)"/>
+</svg>
