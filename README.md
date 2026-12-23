@@ -1,12 +1,19 @@
 # James Shivak | Engineering portfolio
 
-The existing React 19 and Vite site presents four engineering case studies and five additional projects. Production builds include prerendered HTML for each route. Client-side navigation preserves real links for opening projects in new tabs.
+Personal engineering portfolio showcasing FPGA design, embedded controls, robotics, machine learning and hardware/software integration.
+
+**[View the live portfolio](https://james-shivak-portfolio.vercel.app)**
+
+![Engineering portfolio social preview](public/social-preview.png)
+
+The React 19 and Vite site presents four engineering case studies and five additional projects. Production builds include prerendered HTML for each route, route-specific metadata and client-side navigation with real links.
 
 ## Run and verify
 
 Use a version of Node compatible with Vite 7. On a clean checkout, install the locked packages with `npm ci`.
 
 ```sh
+npm ci
 npm run dev
 npm run verify
 npm run build
