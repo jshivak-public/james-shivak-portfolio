@@ -1,36 +1,30 @@
-# James Shivak Portfolio — Minimal White Redesign
+# James Shivak | Engineering portfolio
 
-A clean React/Vite portfolio built around a full-screen identity hero, project-first homepage, and dedicated detail routes.
+The existing React 19 and Vite site presents four engineering case studies and five additional projects. Production builds include prerendered HTML for each route. Client-side navigation preserves real links for opening projects in new tabs.
 
-## Run locally
+## Run and verify
 
-```bash
-npm install
+Use a version of Node compatible with Vite 7. On a clean checkout, install the locked packages with `npm ci`.
+
+```sh
 npm run dev
+npm run verify
+npm run build
+node scripts/verify.mjs --dist
+npm run preview
 ```
 
-## Deploy to Vercel
+For an offline preview, run `npm run offline` after building and open `dist/preview.html` in a browser. Keep the generated media folders beside the file. For browser checks, use a Python environment with Playwright and Chromium and run `python scripts/browser_check.py` after generating the offline preview. It intercepts a local test origin and serves the built files directly without publishing or contacting remote sites.
 
-Import this folder/repository into Vercel. `vercel.json` already includes the SPA rewrite needed for direct project URLs.
+## Editing the site
 
-## Routes
+- `src/App.jsx` contains the homepage, professional experience, skills, contact, and route selection.
+- `src/profile.js` holds profile links. The resume remains at `public/resume.pdf`.
+- `src/caseStudies.js` lists the featured projects in display order. `src/additional.js` preserves the existing additional work.
+- `src/Projects.jsx` contains the shared cards, project pages, metrics, tags, and media viewer.
+- `src/Diagrams.jsx` defines the technical diagrams. `public/board.svg` is an illustrative development board.
+- `src/routes.js` defines URLs and metadata. Update the production origin there and in `index.html` together if the domain changes.
+- `scripts/render.mjs` adds route-specific HTML after Vite builds the client. The existing Vercel fallback handles other paths.
+- `PORTFOLIO_REVIEW.md` records asset provenance, missing evidence and details to check before publishing.
 
-- `/`
-- `/projects/maverick`
-- `/projects/sign-quest`
-- `/projects/cnh`
-- `/projects/iot-sensor-hub`
-- `/projects/echo-me`
-- `/projects/portable-systems`
-
-## Project media
-
-Real project media is stored under `public/projects/`. Portable Systems and IoT Sensor Hub include browser-friendly MP4 video. Gallery images open into a full-screen lightbox when clicked. CNH Industrial intentionally includes only the tractor photo in the website package, and Echo Me intentionally uses its single supplied circuit-schematic photo once rather than duplicating it.
-
-## Resume
-
-`public/resume.pdf` is currently the uploaded **Systems / Robotics Software** resume. Replace that file if you want the portfolio to link to a different resume version.
-
-## Contact links
-
-Edit the `profile` object at the top of `src/App.jsx` to change LinkedIn, GitHub, email, or resume location.
+Do not put private reports, unreleased employer files, game ROMs, or confidential schematics in `public/`.

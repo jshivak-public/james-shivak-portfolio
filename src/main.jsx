@@ -1,10 +1,14 @@
 import React from 'react';
-import { createRoot } from 'react-dom/client';
+import { createRoot, hydrateRoot } from 'react-dom/client';
 import App from './App.jsx';
+import { currentPath, findProject } from './routes.js';
 import './styles.css';
 
-createRoot(document.getElementById('root')).render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
-);
+const root = document.getElementById('root');
+const path = currentPath();
+const view = <React.StrictMode><App initialPath={path}/></React.StrictMode>;
+if (root.hasChildNodes() && document.body.dataset.route === (findProject(path)?.slug || path)) {
+  hydrateRoot(root, view);
+} else {
+  createRoot(root).render(view);
+}

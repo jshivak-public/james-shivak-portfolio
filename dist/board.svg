@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 354" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<title>Isometric diagram of an FPGA development board</title>
+<defs>
+  <g id="hole" stroke="#3a4860"><circle r="9" fill="#e0e9f7"/><circle r="5.8" fill="#516078"/><ellipse cy="2" rx="4.5" ry="3.4" fill="white" stroke="none"/></g>
+  <g id="via"><circle r="1.8" fill="#fff" stroke="#607da7" stroke-width=".9"/><circle r=".75" fill="#364862"/></g>
+  <g id="jumper"><g stroke="#283754" stroke-width="1" stroke-linejoin="round"><path d="M0 2.7h2.7l-14 -14H-14Z" fill="#c6d2e3"/><path d="M2.7 2.7V0l-14 -14v2.7Z" fill="#8b9cb4"/><rect x="-14" y="-14" width="2.7" height="2.7" fill="white"/></g></g>
+  <g id="header"><g stroke="#202c43" stroke-width="1" stroke-linejoin="round"><path d="M0 9h9l-5 -5H-5Z" fill="#c6d2e3"/><path d="M9 9V0l-5 -5v9Z" fill="#8b9cb4"/><rect x="-5" y="-5" width="9" height="9" fill="#44516a"/></g><use href="#jumper" x="-2" y="-2"/></g>
+  <g id="strip"><use href="#header" x="0" y="0"/><use href="#header" x="9" y="0"/><use href="#header" x="18" y="0"/><use href="#header" x="27" y="0"/><use href="#header" x="36" y="0"/><use href="#header" x="45" y="0"/><use href="#header" x="54" y="0"/><use href="#header" x="63" y="0"/></g>
+  <g id="socket"><g stroke="#202c43" stroke-width="1" stroke-linejoin="round"><path d="M0 10h10l-11 -11H-11Z" fill="#c6d2e3"/><path d="M10 10V0l-11 -11v10Z" fill="#8b9cb4"/><rect x="-11" y="-11" width="10" height="10" fill="#51647a"/></g><rect x="-9" y="-9" width="6" height="6" stroke="#e8edf5" stroke-width=".85" fill="#263550"/></g>
+  <g id="cap"><g stroke="#4b5a72" stroke-width="1" stroke-linejoin="round"><path d="M0 12h6l-3 -3H-3Z" fill="#c6d2e3"/><path d="M6 12V0l-3 -3v12Z" fill="#8b9cb4"/><rect x="-3" y="-3" width="6" height="12" fill="#edf2f9"/></g><path d="M-3 0h6v6h-6z" fill="#97a9bf" stroke="#50617c" stroke-width=".8"/></g>
+  <g id="res"><g stroke="#536581" stroke-width="1" stroke-linejoin="round"><path d="M0 5h10l-2 -2H-2Z" fill="#c6d2e3"/><path d="M10 5V0l-2 -2v5Z" fill="#8b9cb4"/><rect x="-2" y="-2" width="10" height="5" fill="#f8fafd"/></g><path d="M1 -2h4v5H1Z" fill="#384661"/></g>
+  <g id="led"><g stroke="#425376" stroke-width="1" stroke-linejoin="round"><path d="M0 6h11l-3 -3H-3Z" fill="#c6d2e3"/><path d="M11 6V0l-3 -3v6Z" fill="#8b9cb4"/><rect x="-3" y="-3" width="11" height="6" fill="#edf5ff"/></g><path d="M0 -3h5v6H0Z" fill="#2968ef"/></g>
+  <g id="button"><g stroke="#202c43" stroke-width="1" stroke-linejoin="round"><path d="M0 21h21l-5 -5H-5Z" fill="#c6d2e3"/><path d="M21 21V0l-5 -5v21Z" fill="#8b9cb4"/><rect x="-5" y="-5" width="21" height="21" fill="#eff5ff"/></g><g stroke="#233755"><circle cx="5" cy="5" r="8" fill="#3c5174"/><circle cx="2" cy="2" r="7.6" fill="#d2e1ff"/><circle cx="2" cy="2" r="5" fill="#f9fbff" stroke="#9ab2e4"/></g></g>
+  <g id="pad"><path d="M0 0v-9h2.2v9Z" stroke="#314366" fill="#fbfcff" stroke-width=".8"/></g>
+  <g id="edge"><use href="#pad" x="-41" y="-44"/><use href="#pad" x="-36.5" y="-44"/><use href="#pad" x="-32" y="-44"/><use href="#pad" x="-27.5" y="-44"/><use href="#pad" x="-23" y="-44"/><use href="#pad" x="-18.5" y="-44"/><use href="#pad" x="-14" y="-44"/><use href="#pad" x="-9.5" y="-44"/><use href="#pad" x="-5" y="-44"/><use href="#pad" x="-0.5" y="-44"/><use href="#pad" x="4" y="-44"/><use href="#pad" x="8.5" y="-44"/><use href="#pad" x="13" y="-44"/><use href="#pad" x="17.5" y="-44"/><use href="#pad" x="22" y="-44"/><use href="#pad" x="26.5" y="-44"/><use href="#pad" x="31" y="-44"/><use href="#pad" x="35.5" y="-44"/><use href="#pad" x="40" y="-44"/></g>
+  <g id="route" stroke="#507dd3" stroke-width="1.1"><path d="M0 0V-19L12 -31V-50"/><circle cy="-50" cx="12" r="1.5" fill="#fff"/></g>
+  <g id="chip"><g stroke="#202c43" stroke-width="1" stroke-linejoin="round"><path d="M0 20h18l-4 -4H-4Z" fill="#c6d2e3"/><path d="M18 20V0l-4 -4v20Z" fill="#8b9cb4"/><rect x="-4" y="-4" width="18" height="20" fill="#e1ebfa"/></g><circle r="1.5" fill="#536782"/></g>
+  <g id="guide" stroke="#b5c6e1" stroke-width=".9"><path d="M-5 0h10M0 -5V5"/></g>
+</defs>
+<g stroke="#c6d5e9" stroke-width=".8" stroke-dasharray="4 5">
+  <path d="M17 166 273 18M295 329 547 184M14 143 344 333M206 19 547 216"/>
+  <path d="M42 211 303 60M254 301 512 152M88 80 454 291"/>
+</g>
+<use href="#guide" x="33" y="83"/><use href="#guide" x="509" y="92"/><use href="#guide" x="124" y="285"/><use href="#guide" x="499" y="264"/><use href="#guide" x="376" y="25"/>
+<g transform="matrix(.866 .5 -.866 .5 239 38)">
+  <rect x="10" y="10" width="316" height="218" rx="13" fill="#c8daff" opacity=".38"/>
+  <rect x="6" y="6" width="316" height="218" rx="13" fill="#849cc0" stroke="#243752" stroke-width="1.6"/>
+  <rect x="3" y="3" width="316" height="218" rx="13" fill="#c1d0ec" stroke="#415575" stroke-width="1"/>
+  <rect width="316" height="218" rx="13" fill="#f5f9ff" stroke="#293c5c" stroke-width="1.65"/>
+  <rect x="4" y="4" width="308" height="210" rx="10" stroke="#aabbd6"/>
+  <use href="#hole" x="17" y="17"/><use href="#hole" x="299" y="17"/><use href="#hole" x="17" y="201"/><use href="#hole" x="299" y="201"/>
+  <g stroke="#a0b8da" stroke-width="1.05">
+  <path d="M33 28v26l24 24H130M124 152l-26 26v25M205 80h25l18 18h35"/><path d="M38 28v30l24 24H130M130 152l-26 26v25M205 85h29l18 18h35"/><path d="M43 28v34l24 24H130M136 152l-26 26v25M205 90h33l18 18h35"/><path d="M48 28v38l24 24H130M142 152l-26 26v25M205 95h37l18 18h35"/><path d="M53 28v42l24 24H130M148 152l-26 26v25M205 100h41l18 18h35"/><path d="M58 28v46l24 24H130M154 152l-26 26v25M205 105h45l18 18h35"/><path d="M63 28v50l24 24H130M160 152l-26 26v25M205 110h49l18 18h35"/><path d="M68 28v54l24 24H130M166 152l-26 26v25M205 115h53l18 18h35"/>
+  <path d="M40 209v-34l21 -21v-25l22 -22M206 14v25l29 29h64M254 210v-22l-23 -23h-34"/><path d="M44 209v-34l21 -21v-25l22 -22M210 14v25l29 29h64M259 210v-22l-23 -23h-34"/><path d="M48 209v-34l21 -21v-25l22 -22M214 14v25l29 29h64M264 210v-22l-23 -23h-34"/><path d="M52 209v-34l21 -21v-25l22 -22M218 14v25l29 29h64M269 210v-22l-23 -23h-34"/><path d="M56 209v-34l21 -21v-25l22 -22M222 14v25l29 29h64M274 210v-22l-23 -23h-34"/>
+  <path d="M19 42h11l26 26v42L25 141H9m4 39h22l31 -31h39v-30M227 12v15l27 27h47M74 14v35l29 29v52M244 194h-44l-32 -32h-22"/>
+  </g>
+  <use href="#via" x="41" y="36"/><use href="#via" x="46" y="36"/><use href="#via" x="51" y="36"/><use href="#via" x="56" y="36"/><use href="#via" x="61" y="36"/><use href="#via" x="66" y="36"/><use href="#via" x="71" y="36"/><use href="#via" x="76" y="36"/><use href="#via" x="81" y="36"/><use href="#via" x="86" y="36"/><use href="#via" x="91" y="36"/><use href="#via" x="96" y="36"/><use href="#via" x="284" y="65"/><use href="#via" x="284" y="70"/><use href="#via" x="284" y="75"/><use href="#via" x="284" y="80"/><use href="#via" x="284" y="85"/><use href="#via" x="284" y="90"/><use href="#via" x="284" y="95"/><use href="#via" x="284" y="100"/><use href="#via" x="284" y="105"/><use href="#via" x="284" y="110"/><use href="#via" x="284" y="115"/><use href="#via" x="284" y="120"/><use href="#via" x="284" y="125"/><use href="#via" x="284" y="130"/><use href="#via" x="284" y="135"/><use href="#via" x="284" y="140"/><use href="#via" x="284" y="145"/><use href="#via" x="284" y="150"/><use href="#via" x="27" y="166"/><use href="#via" x="32" y="166"/><use href="#via" x="37" y="166"/><use href="#via" x="42" y="166"/><use href="#via" x="47" y="166"/><use href="#via" x="52" y="166"/><use href="#via" x="57" y="166"/><use href="#via" x="71" y="191"/><use href="#via" x="76" y="191"/><use href="#via" x="81" y="191"/><use href="#via" x="86" y="191"/><use href="#via" x="91" y="191"/><use href="#via" x="96" y="191"/><use href="#via" x="101" y="191"/><use href="#via" x="106" y="191"/><use href="#via" x="111" y="191"/><use href="#via" x="133" y="187"/><use href="#via" x="138" y="187"/><use href="#via" x="143" y="187"/><use href="#via" x="148" y="187"/><use href="#via" x="153" y="187"/><use href="#via" x="158" y="187"/><use href="#via" x="163" y="187"/><use href="#via" x="168" y="187"/><use href="#via" x="173" y="187"/><use href="#via" x="178" y="187"/><use href="#via" x="183" y="187"/><use href="#via" x="188" y="187"/><use href="#via" x="193" y="187"/><use href="#via" x="198" y="187"/><use href="#via" x="203" y="187"/><use href="#via" x="208" y="187"/><use href="#via" x="213" y="187"/><use href="#via" x="218" y="187"/><use href="#via" x="223" y="187"/>
+  <g transform="translate(151 109)">
+    <use href="#route" x="-35" y="-44"/><use href="#route" x="-30" y="-44"/><use href="#route" x="-25" y="-44"/><use href="#route" x="-20" y="-44"/><use href="#route" x="-15" y="-44"/><use href="#route" x="-10" y="-44"/><use href="#route" x="-5" y="-44"/><use href="#route" x="0" y="-44"/><use href="#route" x="5" y="-44"/><use href="#route" x="10" y="-44"/><use href="#route" x="15" y="-44"/><use href="#route" x="20" y="-44"/><use href="#route" x="25" y="-44"/><g transform="rotate(90)"><use href="#route" x="-24" y="-44"/><use href="#route" x="-19" y="-44"/><use href="#route" x="-14" y="-44"/><use href="#route" x="-9" y="-44"/><use href="#route" x="-4" y="-44"/><use href="#route" x="1" y="-44"/><use href="#route" x="6" y="-44"/><use href="#route" x="11" y="-44"/><use href="#route" x="16" y="-44"/><use href="#route" x="21" y="-44"/></g>
+    <g transform="rotate(-90)"><use href="#route" x="-29" y="-44"/><use href="#route" x="-24" y="-44"/><use href="#route" x="-19" y="-44"/><use href="#route" x="-14" y="-44"/><use href="#route" x="-9" y="-44"/><use href="#route" x="-4" y="-44"/><use href="#route" x="1" y="-44"/><use href="#route" x="6" y="-44"/><use href="#route" x="11" y="-44"/><use href="#route" x="16" y="-44"/><use href="#route" x="21" y="-44"/><use href="#route" x="26" y="-44"/><use href="#route" x="31" y="-44"/></g>
+    <g stroke="#5685e4"><path d="M-28 43v17l11 11v21"/><path d="M-21 43v17l11 11v21"/><path d="M-14 43v17l11 11v21"/><path d="M-7 43v17l11 11v21"/><path d="M0 43v17l11 11v21"/><path d="M7 43v17l11 11v21"/><path d="M14 43v17l11 11v21"/><path d="M21 43v17l11 11v21"/></g>
+  </g>
+  <use href="#strip" x="42" y="14"/><use href="#strip" x="119" y="14"/><use href="#strip" x="196" y="14"/>
+  <use href="#socket" x="293" y="46"/><use href="#socket" x="293" y="56"/><use href="#socket" x="293" y="66"/><use href="#socket" x="293" y="76"/><use href="#socket" x="293" y="86"/><use href="#socket" x="293" y="96"/><use href="#socket" x="293" y="106"/><use href="#socket" x="293" y="116"/><use href="#socket" x="293" y="126"/><use href="#socket" x="293" y="136"/><use href="#socket" x="293" y="146"/><use href="#socket" x="293" y="156"/><use href="#socket" x="283" y="46"/><use href="#socket" x="283" y="56"/><use href="#socket" x="283" y="66"/><use href="#socket" x="283" y="76"/><use href="#socket" x="283" y="86"/><use href="#socket" x="283" y="96"/><use href="#socket" x="283" y="106"/><use href="#socket" x="283" y="116"/><use href="#socket" x="283" y="126"/><use href="#socket" x="283" y="136"/><use href="#socket" x="283" y="146"/><use href="#socket" x="283" y="156"/>
+  <use href="#cap" x="42" y="45"/><use href="#cap" x="52" y="45"/><use href="#cap" x="62" y="45"/><use href="#cap" x="72" y="45"/><use href="#cap" x="82" y="45"/><use href="#res" x="25" y="73"/><use href="#res" x="25" y="82"/><use href="#res" x="25" y="91"/><use href="#res" x="25" y="100"/><use href="#res" x="25" y="109"/><use href="#led" x="15" y="78"/><use href="#led" x="15" y="88"/><use href="#led" x="15" y="98"/><use href="#led" x="15" y="108"/>
+  <use href="#button" x="18" y="127"/><use href="#button" x="49" y="126"/>
+  <use href="#res" x="84" y="155"/><use href="#res" x="84" y="162"/><use href="#res" x="84" y="169"/><use href="#res" x="84" y="176"/><use href="#cap" x="114" y="165"/><use href="#cap" x="123" y="165"/><use href="#cap" x="132" y="165"/>
+  <use href="#led" x="239" y="148"/><use href="#led" x="239" y="157"/><use href="#led" x="239" y="166"/><use href="#led" x="239" y="175"/><use href="#button" x="261" y="163"/>
+  <use href="#cap" x="207" y="37"/><use href="#cap" x="217" y="37"/><use href="#cap" x="227" y="37"/><use href="#chip" x="244" y="39"/><use href="#cap" x="271" y="36"/><use href="#cap" x="279" y="36"/>
+  <use href="#res" x="259" y="75"/><use href="#res" x="259" y="84"/><use href="#res" x="259" y="93"/><use href="#res" x="259" y="102"/><use href="#res" x="259" y="111"/><use href="#res" x="259" y="120"/><use href="#cap" x="226" y="126"/><use href="#cap" x="235" y="126"/><use href="#cap" x="244" y="126"/>
+  <g transform="translate(205 66)">
+    <g stroke="#2d456e" stroke-width="5" stroke-dasharray="1.6 2"><path d="M-4 0v51M34 0v51"/></g>
+    <g stroke="#202c43" stroke-width="1" stroke-linejoin="round"><path d="M0 53h34l-5 -5H-5Z" fill="#c6d2e3"/><path d="M34 53V0l-5 -5v53Z" fill="#8b9cb4"/><rect x="-5" y="-5" width="34" height="53" fill="#d5e1f4"/></g><rect x="-2" y="-2" width="28" height="47" fill="#f9fbff" stroke="#8ea1c4"/>
+    <circle r="1.65" cx="2" cy="2" fill="#53617b"/><path d="M12 8v27m4 -27v17m-8 -17v20" stroke="#8a9aba"/>
+  </g>
+  <g transform="translate(151 109)">
+    <use href="#edge" transform="rotate(0)"/><use href="#edge" transform="rotate(90)"/><use href="#edge" transform="rotate(180)"/><use href="#edge" transform="rotate(270)"/>
+    <rect x="-49" y="-49" width="94" height="94" rx="4" fill="#193561" stroke="#192d50" stroke-width="1.5"/>
+    <rect x="-54" y="-54" width="94" height="94" rx="4" fill="#c6d9ff" stroke="#21469b" stroke-width="1.8"/>
+    <rect x="-49" y="-49" width="84" height="84" rx="2" fill="#e7efff" stroke="#4c7ee2" stroke-width="1.1"/>
+    <circle cx="-42" cy="-42" r="3" fill="#3966c4"/>
+    <text x="-7" y="-6" font-family="Arial,sans-serif" font-size="22" font-weight="bold" fill="#1f4fac" text-anchor="middle">FPGA</text>
+    <path d="M-30 3H16M-30 9H-3" stroke="#668dd3" stroke-width="1.6"/>
+  </g>
+  <use href="#chip" x="63" y="86"/><use href="#cap" x="69" y="110"/><use href="#cap" x="78" y="110"/><use href="#cap" x="87" y="110"/>
+  <use href="#res" x="144" y="166"/><use href="#res" x="144" y="173"/><use href="#res" x="144" y="180"/>
+  <use href="#strip" x="144" y="199"/><use href="#strip" x="220" y="199"/>
+  <g transform="translate(49 176)">
+  <g stroke="#202c43" stroke-width="1" stroke-linejoin="round"><path d="M0 44h46l-16 -16H-16Z" fill="#c6d2e3"/><path d="M46 44V0l-16 -16v44Z" fill="#8b9cb4"/><rect x="-16" y="-16" width="46" height="44" fill="#edf2fa"/></g>
+  <path d="M-16 28h46l16 16H0Z" fill="#c3d1e6" stroke="#304466" stroke-width="1.5"/>
+  <path d="M-9 31H29L39 41H1Z" fill="#283952" stroke="#273751"/>
+  <path d="M-1 35h27l3 3H2Z" fill="#f3f7fe"/>
+  <path d="M-11 22h36m-34 -29h10v7h-10zm19 0h10v7H10z" stroke="#526685"/>
+  </g>
+  <use href="#socket" x="109" y="203"/><use href="#socket" x="119" y="203"/><use href="#socket" x="129" y="203"/><use href="#res" x="206" y="166"/><use href="#res" x="206" y="173"/><use href="#res" x="206" y="180"/>
+</g>
+<g stroke="#3167cf" stroke-width="1.15">
+  <path d="M253 117 206 70H109"/><circle cx="253" cy="117" r="3" fill="#255feb" stroke="white"/>
+  <path d="M347 177 401 123H499"/><circle cx="347" cy="177" r="3" fill="#255feb" stroke="white"/>
+  <path d="M305 268 339 302H455"/><circle cx="305" cy="268" r="3" fill="#255feb" stroke="white"/>
+</g>
+<g font-family="Consolas,monospace" font-size="12" letter-spacing="1" fill="#2259bd">
+  <text x="110" y="63">LOGIC</text><text x="497" y="116" text-anchor="end">DDR3</text><text x="454" y="295" text-anchor="end">GPIO</text>
+</g></svg>
